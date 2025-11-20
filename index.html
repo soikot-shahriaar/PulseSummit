@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PulseSummit - Tech Conference 2025</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/favicon.svg">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span class="ms-lg-3 ms-0 me-lg-0 me-3"><i class="bi bi-calendar3"></i> April 15-17, 2025</span>
+                    <span class="ms-lg-4"><i class="bi bi-geo-alt"></i> Tech Center, San Francisco</span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#tickets" class="btn btn-sm btn-outline-primary">Register Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-transparent">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="images/favicon.svg" alt="PulseSummit Logo" class="me-2">
+                <span class="fw-bold">Pulse<span class="text-secondary">Summit</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#speakers">Speakers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#agenda">Schedule</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#tickets">Tickets</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#venue">Venue</a>
+                    </li>
+                    <li class="nav-item ms-lg-3">
+                        <a class="btn btn-primary btn-sm" href="#tickets">Get Tickets</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Animated decorative elements -->
+        <div class="hero-decoration">
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+            <div class="circle circle-3"></div>
+        </div>
+        
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7 mx-lg-3 mx-0">
+                    <h1 class="mb-3 animate-fadeInUp"><span class="text-primary">PULSE</span><span class="text-secondary">SUMMIT</span> 2025</h1>
+                    <p class="lead mb-4 animate-fadeInUp delay-200">The premier tech conference for creators, innovators, and forward-thinkers. Join us for three days of cutting-edge insights, hands-on workshops, and unparalleled networking.</p>
+                    <div class="d-flex flex-wrap animate-fadeInUp delay-400">
+                        <div class="me-4 mb-3">
+                            <i class="bi bi-calendar3 text-primary me-2"></i> April 15-17, 2025
+                        </div>
+                        <div class="me-4 mb-3">
+                            <i class="bi bi-geo-alt text-primary me-2"></i> Tech Center, San Francisco
+                        </div>
+                    </div>
+                    <div class="mt-4 animate-fadeInUp delay-600">
+                        <a href="#tickets" class="btn btn-secondary btn-lg me-3 mb-2 animate-pulse">Get Tickets</a>
+                        <a href="#agenda" class="btn btn-outline-primary btn-lg mb-2">View Schedule</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Timer -->
+    <section class="countdown">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h2>Event Starts In</h2>
+            </div>
+            <div class="row justify-content-center" id="countdown-timer">
+                <div class="col-6 col-sm-6 col-md-3 mb-4 mb-md-0">
+                    <div class="timer-item">
+                        <span class="num" id="days">00</span>
+                        <span class="label">Days</span>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-6 col-md-3 mb-4 mb-md-0">
+                    <div class="timer-item">
+                        <span class="num" id="hours">00</span>
+                        <span class="label">Hours</span>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-6 col-md-3 mb-4 mb-sm-0">
+                    <div class="timer-item">
+                        <span class="num" id="minutes">00</span>
+                        <span class="label">Minutes</span>
+                    </div>
+                </div>
+                <div class="col-6 col-sm-6 col-md-3">
+                    <div class="timer-item">
+                        <span class="num" id="seconds">00</span>
+                        <span class="label">Seconds</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speakers Section -->
+    <section id="speakers" class="speakers">
+        <div class="container">
+            <div class="section-title mb-5">
+                <h2>Our Featured Speakers</h2>
+                <p>Learn from industry leaders and innovators</p>
+            </div>
+            <div class="row">
+                <!-- Speaker 1 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="speaker-card">
+                        <div class="speaker-img">
+                            <img src="images/speakers/speaker-1.jpg" alt="Alex Mercer" class="img-fluid">
+                            <div class="social-links">
+                                <a href="#"><i class="bi bi-twitter"></i></a>
+                                <a href="#"><i class="bi bi-linkedin"></i></a>
+                                <a href="#"><i class="bi bi-globe"></i></a>
+                            </div>
+                        </div>
+                        <div class="speaker-info">
+                            <h5>Alex Mercer</h5>
+                            <p>AI Research Scientist</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Speaker 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="speaker-card">
+                        <div class="speaker-img">
+                            <img src="images/speakers/speaker-2.jpg" alt="Sarah Johnson" class="img-fluid">
+                            <div class="social-links">
+                                <a href="#"><i class="bi bi-twitter"></i></a>
+                                <a href="#"><i class="bi bi-linkedin"></i></a>
+                                <a href="#"><i class="bi bi-globe"></i></a>
+                            </div>
+                        </div>
+                        <div class="speaker-info">
+                            <h5>Sarah Johnson</h5>
+                            <p>UX Design Director</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Speaker 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="speaker-card">
+                        <div class="speaker-img">
+                            <img src="images/speakers/speaker-3.jpg" alt="David Chen" class="img-fluid">
+                            <div class="social-links">
+                                <a href="#"><i class="bi bi-twitter"></i></a>
+                                <a href="#"><i class="bi bi-linkedin"></i></a>
+                                <a href="#"><i class="bi bi-globe"></i></a>
+                            </div>
+                        </div>
+                        <div class="speaker-info">
+                            <h5>David Chen</h5>
+                            <p>Blockchain Developer</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Speaker 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="speaker-card">
+                        <div class="speaker-img">
+                            <img src="images/speakers/speaker-4.jpg" alt="Maya Patel" class="img-fluid">
+                            <div class="social-links">
+                                <a href="#"><i class="bi bi-twitter"></i></a>
+                                <a href="#"><i class="bi bi-linkedin"></i></a>
+                                <a href="#"><i class="bi bi-globe"></i></a>
+                            </div>
+                        </div>
+                        <div class="speaker-info">
+                            <h5>Maya Patel</h5>
+                            <p>Product Strategy Lead</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agenda Section -->
+    <section id="agenda" class="agenda">
+        <div class="container">
+            <div class="section-title mb-5">
+                <h2>Event Schedule</h2>
+                <p>Three days of inspiring sessions and workshops</p>
+            </div>
+            <ul class="nav nav-tabs" id="scheduleTab" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="day1-tab" data-bs-toggle="tab" data-bs-target="#day1" type="button" role="tab" aria-controls="day1" aria-selected="true">Day 1</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="day2-tab" data-bs-toggle="tab" data-bs-target="#day2" type="button" role="tab" aria-controls="day2" aria-selected="false">Day 2</button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="day3-tab" data-bs-toggle="tab" data-bs-target="#day3" type="button" role="tab" aria-controls="day3" aria-selected="false">Day 3</button>
+                </li>
+            </ul>
+            <div class="tab-content" id="scheduleTabContent">
+                <!-- Day 1 -->
+                <div class="tab-pane fade show active" id="day1" role="tabpanel" aria-labelledby="day1-tab">
+                    <div class="event-item">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="event-time">09:00 AM - 10:00 AM</div>
+                            </div>
+                            <div class="col-md-9">
+                                <h5>Registration & Welcome Coffee</h5>
+                                <p>Join us for registration and networking over coffee.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="event-time">10:00 AM - 11:30 AM</div>
+                            </div>
+                            <div class="col-md-9">
+                                <h5>Keynote: The Future of Technology</h5>
+                                <p>Alex Mercer discusses emerging tech trends and their impact on society.</p>
+                                <div class="speaker-tag"><i class="bi bi-person-fill"></i> Alex Mercer</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="event-time">11:45 AM - 12:45 PM</div>
+                            </div>
+                            <div class="col-md-9">
+                                <h5>UX Design in the AI Era</h5>
+                                <p>Exploring how AI is reshaping design practices and user experiences.</p>
+                                <div class="speaker-tag"><i class="bi bi-person-fill"></i> Sarah Johnson</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="event-time">01:00 PM - 02:00 PM</div>
+                            </div>
+                            <div class="col-md-9">
+                                <h5>Lunch Break</h5>
+                                <p>Networking lunch with fellow attendees and speakers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Day 2 -->
+                <div class="tab-pane fade" id="day2" role="tabpanel" aria-labelledby="day2-tab">
+                    <div class="event-item">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="event-time">09:30 AM - 10:30 AM</div>
+                            </div>
+                            <div class="col-md-9">
+                                <h5>Blockchain Beyond Crypto</h5>
+                                <p>Exploring practical applications of blockchain technology across industries.</p>
+                                <div class="speaker-tag"><i class="bi bi-person-fill"></i> David Chen</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="event-time">10:45 AM - 12:15 PM</div>
+                            </div>
+                            <div class="col-md-9">
+                                <h5>Product Strategy Workshop</h5>
+                                <p>Hands-on session on developing innovative product strategies.</p>
+                                <div class="speaker-tag"><i class="bi bi-person-fill"></i> Maya Patel</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="event-time">12:30 PM - 01:30 PM</div>
+                            </div>
+                            <div class="col-md-9">
+                                <h5>Lunch Break</h5>
+                                <p>Networking lunch with fellow attendees and speakers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Day 3 -->
+                <div class="tab-pane fade" id="day3" role="tabpanel" aria-labelledby="day3-tab">
+                    <div class="event-item">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="event-time">09:30 AM - 11:00 AM</div>
+                            </div>
+                            <div class="col-md-9">
+                                <h5>Future of Work Panel Discussion</h5>
+                                <p>Industry experts discuss how technology is reshaping the workplace.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="event-time">11:15 AM - 12:15 PM</div>
+                            </div>
+                            <div class="col-md-9">
+                                <h5>Closing Keynote: Tech for Good</h5>
+                                <p>How technology can address global challenges and create positive change.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="event-item">
+                        <div class="row">
+                            <div class="col-md-3">
+                                <div class="event-time">12:30 PM - 02:00 PM</div>
+                            </div>
+                            <div class="col-md-9">
+                                <h5>Closing Reception</h5>
+                                <p>Final networking opportunity and event wrap-up.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tickets Section -->
+    <section id="tickets" class="tickets">
+        <div class="container">
+            <div class="section-title mb-5">
+                <h2>Get Your Tickets</h2>
+                <p>Secure your spot at the event</p>
+            </div>
+            <div class="row">
+                <!-- Standard Ticket -->
+                <div class="col-md-4">
+                    <div class="ticket-card">
+                        <div class="ticket-header">
+                            <h4>Standard Pass</h4>
+                        </div>
+                        <div class="ticket-body">
+                            <div class="ticket-price">
+                                $299 <small>/person</small>
+                            </div>
+                            <ul class="ticket-features">
+                                <li><i class="bi bi-check-circle-fill"></i> Full conference access</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Conference materials</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Coffee breaks & lunches</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Certificate of attendance</li>
+                                <li class="text-muted"><i class="bi bi-x-circle"></i> Workshop access</li>
+                                <li class="text-muted"><i class="bi bi-x-circle"></i> VIP networking event</li>
+                            </ul>
+                        </div>
+                        <div class="ticket-footer">
+                            <a href="#" class="btn btn-outline-primary btn-lg">Buy Ticket</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Premium Ticket -->
+                <div class="col-md-4">
+                    <div class="ticket-card">
+                        <div class="ticket-header bg-primary">
+                            <h4 class="text-white">Premium Pass</h4>
+                            <span class="badge bg-secondary">Recommended</span>
+                        </div>
+                        <div class="ticket-body">
+                            <div class="ticket-price">
+                                $499 <small>/person</small>
+                            </div>
+                            <ul class="ticket-features">
+                                <li><i class="bi bi-check-circle-fill"></i> Full conference access</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Conference materials</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Coffee breaks & lunches</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Certificate of attendance</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Workshop access</li>
+                                <li class="text-muted"><i class="bi bi-x-circle"></i> VIP networking event</li>
+                            </ul>
+                        </div>
+                        <div class="ticket-footer">
+                            <a href="#" class="btn btn-primary btn-lg">Buy Ticket</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- VIP Ticket -->
+                <div class="col-md-4">
+                    <div class="ticket-card">
+                        <div class="ticket-header bg-secondary">
+                            <h4 class="text-white">VIP Pass</h4>
+                        </div>
+                        <div class="ticket-body">
+                            <div class="ticket-price">
+                                $799 <small>/person</small>
+                            </div>
+                            <ul class="ticket-features">
+                                <li><i class="bi bi-check-circle-fill"></i> Full conference access</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Conference materials</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Coffee breaks & lunches</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Certificate of attendance</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Workshop access</li>
+                                <li><i class="bi bi-check-circle-fill"></i> VIP networking event</li>
+                            </ul>
+                        </div>
+                        <div class="ticket-footer">
+                            <a href="#" class="btn btn-secondary btn-lg">Buy Ticket</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title mb-5">
+                <h2>What People Say</h2>
+                <p>Feedback from previous attendees</p>
+            </div>
+            <div id="testimonial-carousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-text">
+                                        "PulseSummit exceeded all my expectations. The quality of speakers and the insights shared were invaluable for my career. I left with so many new connections and ideas."
+                                    </div>
+                                    <div class="client">
+                                        <img src="images/speakers/testimonial-1.jpg" alt="Michael Roberts">
+                                        <div class="client-info">
+                                            <h6>Michael Roberts</h6>
+                                            <p>Product Manager</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-text">
+                                        "The workshops were incredibly hands-on and practical. I implemented what I learned immediately when I got back to my team. Definitely worth the investment!"
+                                    </div>
+                                    <div class="client">
+                                        <img src="images/speakers/testimonial-2.jpg" alt="Jennifer Lee">
+                                        <div class="client-info">
+                                            <h6>Jennifer Lee</h6>
+                                            <p>Senior Developer</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-text">
+                                        "The networking opportunities alone were worth the ticket price. I connected with potential partners and clients that I wouldn't have met otherwise."
+                                    </div>
+                                    <div class="client">
+                                        <img src="images/speakers/testimonial-3.jpg" alt="Thomas Wilson">
+                                        <div class="client-info">
+                                            <h6>Thomas Wilson</h6>
+                                            <p>Startup Founder</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="testimonial-card">
+                                    <div class="testimonial-text">
+                                        "An incredibly well-organized event with top-notch speakers. The discussions were thought-provoking and relevant to today's tech landscape."
+                                    </div>
+                                    <div class="client">
+                                        <img src="images/speakers/testimonial-4.jpg" alt="Sophia Garcia">
+                                        <div class="client-info">
+                                            <h6>Sophia Garcia</h6>
+                                            <p>UX Researcher</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#testimonial-carousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#testimonial-carousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2>Stay Updated</h2>
+                    <p class="lead mb-4">Subscribe to our newsletter for event updates, speaker announcements, and early bird offers.</p>
+                    <div class="form-wrapper">
+                        <form class="needs-validation" novalidate>
+                            <div class="input-group mb-3">
+                                <input type="email" class="form-control form-control-lg" placeholder="Your email address" required>
+                                <button class="btn btn-secondary" type="submit">Subscribe</button>
+                            </div>
+                            <div class="invalid-feedback">
+                                Please provide a valid email address.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Venue Section -->
+    <section id="venue" class="venue">
+        <div class="container">
+            <div class="section-title mb-5">
+                <h2>Event Venue</h2>
+                <p>Join us at the Tech Center in San Francisco</p>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div id="venue-map">
+                        <img src="images/backgrounds/venue.jpg" alt="Tech Center Venue" class="img-fluid rounded">
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="venue-details">
+                        <h5>Tech Center</h5>
+                        <p>Our state-of-the-art venue offers the perfect environment for learning, networking, and inspiration.</p>
+                        <div class="venue-info">
+                            <p><i class="bi bi-geo-alt"></i>123 Innovation Street, San Francisco, CA 94107</p>
+                            <p><i class="bi bi-telephone"></i>(415) 555-1234</p>
+                            <p><i class="bi bi-envelope"></i>venue@techcenter.com</p>
+                            <p><i class="bi bi-car-front"></i>Parking available on premises</p>
+                            <p><i class="bi bi-train-front"></i>10-minute walk from Downtown Metro Station</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <!-- Column 1 -->
+                <div class="col-md-6 col-lg-3 mb-4 mb-lg-0">
+                    <h5>About PulseSummit</h5>
+                    <p>The premier tech conference bringing together innovators, creators, and thought leaders from around the world.</p>
+                    <div class="social mt-3">
+                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Column 2 -->
+                <div class="col-md-6 col-lg-3 mb-4 mb-lg-0">
+                    <h5>Quick Links</h5>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#speakers">Speakers</a></li>
+                        <li><a href="#agenda">Schedule</a></li>
+                        <li><a href="#tickets">Tickets</a></li>
+
+                        <li><a href="#venue">Venue</a></li>
+                        
+                    </ul>
+                </div>
+                
+                <!-- Column 3 -->
+                <div class="col-md-6 col-lg-3 mb-4 mb-lg-0">
+                    <h5>Contact Info</h5>
+                    <ul>
+                        <li><i class="bi bi-geo-alt me-2"></i> 123 Innovation Street, San Francisco</li>
+                        <li><i class="bi bi-telephone me-2"></i> (123) 456-7890</li>
+                        <li><i class="bi bi-envelope me-2"></i> info@pulsesummit.com</li>
+                    </ul>
+                </div>
+                
+                <!-- Column 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <h5>Newsletter</h5>
+                    <p>Subscribe for event updates and offers</p>
+                    <div class="form-wrapper">
+                        <form class="needs-validation" novalidate>
+                            <div class="input-group mb-3">
+                                <input type="email" class="form-control" placeholder="Email" required>
+                                <button class="btn btn-secondary" type="submit"><i class="bi bi-arrow-right"></i></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <div><span>© 2025 PulseSummit.</span></div>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                    <span class="text-white">Developed by </span>
+                    <a href="https://rivertheme.com" class="fw-semibold text-decoration-none" target="_blank" rel="noopener">RiverTheme</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/countdown.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html> 
